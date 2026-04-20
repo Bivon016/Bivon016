@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=38&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Bivon;Full-Stack+Developer;Mobile+%26+Web+Systems+Builder;Turning+Ideas+into+Scalable+Products;AI+%26+Real-World+Integrations" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=38&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Bivon;Full-Stack+Developer;Turning+Ideas+into+Scalable+Products;AI+%26+Real-World+Integrations" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&color=0A66C2&style=for-the-badge" />
-  <img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Followers&style=for-the-badge&color=0A66C2" />
+  <img src="https://komarev.com/ghpvc/?username=Bivon016&label=PROFILE+VIEWS&color=0A66C2&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/Bivon016?label=Followers&style=for-the-badge&color=0A66C2" />
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 
 ## 🚀 SYSTEM PROFILE
 **Name:** Bivon  
-**Role:** Full-Stack Developer | Mobile & Web Builder | Product-Oriented Engineer  
+**Role:** Full-Stack Developer | Web Builder | Product-Oriented Engineer  
 **Focus:** Building practical, scalable systems with clean architecture, beautiful UX, and real-world integrations  
 **Location:** Nairobi, Kenya  
 **Portfolio:** [View Portfolio](https://your-portfolio-link.vercel.app/)  
@@ -26,17 +26,16 @@
 ## 👨‍💻 ABOUT ME
 Computer Science student and passionate builder who loves turning real problems into production-ready applications. I focus on **shipping usable products** — not just writing code.
 
-- 🎓 **BSc Computer Science** — [Your University] (Expected Graduation: 2027)
+- 🎓 **BSc Computer Science** — [Egerton University] (Expected Graduation: 2027)
 - 💼 Previous Experience — [Briefly mention any internship or projects, e.g., Software Developer Intern]
-- 🌍 Based in Nairobi, Kenya
-- 🔭 Currently working on **Project Name** — [Short one-line description, e.g., AI-powered task management platform for teams]
+- 🌍 Based in Nyahururu, Kenya
+- 🔭 Currently working on **Student Graing System** — [Short one-line description, e.g., AI-powered task management platform for teams]
 
 ---
 
 ## 🔥 CORE DOMAINS
 <p align="center">
   <img src="https://img.shields.io/badge/Full-Stack_Development-0A66C2?style=for-the-badge&logo=react&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Mobile_Development-0A66C2?style=for-the-badge&logo=flutter&logoColor=white"/>
   <img src="https://img.shields.io/badge/Backend_&_APIs-0A66C2?style=for-the-badge&logo=fastapi&logoColor=white"/>
   <img src="https://img.shields.io/badge/Real_Integrations-0A66C2?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/AI_Productivity_Tools-0A66C2?style=for-the-badge"/>
@@ -46,18 +45,14 @@ Computer Science student and passionate builder who loves turning real problems 
 
 ## 🛠️ TECH STACK
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,react,nextjs,typescript,fastapi,nodejs,firebase,postgresql,supabase,tailwind,figma,git,github,vscode,androidstudio" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,fastapi,nodejs,firebase,postgresql,supabase,tailwind,figma,git,github,vscode,androidstudio" />
 </p>
 
 ---
 
 ## ⚡ FEATURED PROJECTS
 (Replace with your actual 2–3 best projects)
-
-**Project 1: TaskMaster / Your Project Name**  
-AI-powered productivity platform for students and teams. Features real-time collaboration, smart reminders, and M-Pesa integration.  
-**Tech:** Flutter, Firebase, FastAPI  
-[Live Demo](link) • [GitHub Repo](link)
+nk)
 
 **Project 2: Project Name**  
 Short description of what it does and the problem it solves.  
@@ -78,19 +73,19 @@ Short description of what it does and the problem it solves.
 
 ## 📊 GITHUB ANALYTICS
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Bivon016&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=radical" alt="Streak Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bivon016&theme=radical" alt="Streak Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bivon016&layout=compact&theme=radical" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0d1117&color=36BCF7&line=36BCF7&point=ffffff&hide_border=true" alt="Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Bivon016&bg_color=0d1117&color=36BCF7&line=36BCF7&point=ffffff&hide_border=true" alt="Activity Graph" />
 </p>
 
 ---
@@ -111,13 +106,13 @@ Short description of what it does and the problem it solves.
 
 ## 📫 CONTACT ME
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/Bivon016">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>&nbsp;&nbsp;
   <a href="https://linkedin.com/in/your-linkedin-username">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>&nbsp;&nbsp;
-  <a href="mailto:your.email@gmail.com">
+  <a href="mailto:bivon016@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>&nbsp;&nbsp;
   <a href="https://your-portfolio-link.vercel.app/">
